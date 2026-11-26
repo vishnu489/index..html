@@ -1,0 +1,86 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 100px;
+    letter-spacing: 1px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    border: 5px solid black;
+    margin: auto;
+    width: max-content;
+}
+
+.cell {
+    border: 3px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 70px;
+    font-weight: normal;
+    user-select: none;
+}
+
+.cell:hover {
+    background-color: #f5f5f5;
+}
+
+.turn {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 35px;
+    margin-bottom: 45px;
+}
+
+.restart {
+    background: white;
+    border: 5px solid black;
+    padding: 15px 25px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.restart:hover {
+    background: black;
+    color: white;
+}
+
+@media (max-width: 400px) {
+    h1 {
+        margin-bottom: 60px;
+    }
+
+    .board {
+        grid-template-columns: repeat(3, 85px);
+        grid-template-rows: repeat(3, 85px);
+    }
+
+    .cell {
+        font-size: 60px;
+    }
+}
